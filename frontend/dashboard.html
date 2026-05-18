@@ -1,0 +1,180 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <h1>Dashboard</h1>
+
+    <div class="cards">
+
+        <div class="card">
+            <h2>Total Reviews</h2>
+            <p id="totalReviews">0</p>
+        </div>
+
+        <div class="card">
+            <h2>Positive</h2>
+            <p id="positiveCount">0</p>
+        </div>
+
+        <div class="card">
+            <h2>Negative</h2>
+            <p id="negativeCount">0</p>
+        </div>
+
+    </div>
+
+    <canvas id="sentimentChart"></canvas>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">
+
+        📊 AI Dashboard
+
+    </div>
+
+    <ul class="nav-links">
+
+        <li>
+            <a href="home.html">🏠 Home</a>
+        </li>
+
+        <li>
+            <a href="analyze.html">🧠 Analyze</a>
+        </li>
+
+        <li>
+            <a href="history.html">📜 History</a>
+        </li>
+
+        <li>
+            <a href="about.html">ℹ️ About</a>
+        </li>
+
+    </ul>
+
+</nav>
+
+<div class="dashboard-container">
+
+    <h1 class="dashboard-title">
+
+        📊 Analytics Dashboard
+
+    </h1>
+
+    <div class="dashboard-cards">
+
+        <div class="dashboard-card">
+
+            <h2>Total Reviews</h2>
+
+            <p id="totalCount">0</p>
+
+        </div>
+
+        <div class="dashboard-card">
+
+            <h2>Positive 😊</h2>
+
+            <p id="positiveCount">0</p>
+
+        </div>
+
+        <div class="dashboard-card">
+
+            <h2>Negative 😔</h2>
+
+            <p id="negativeCount">0</p>
+
+        </div>
+
+        <div class="dashboard-card">
+
+            <h2>Neutral 😐</h2>
+
+            <p id="neutralCount">0</p>
+
+        </div>
+
+    </div>
+
+    <div class="chart-section">
+
+    <div class="chart-box">
+
+        <h2>Sentiment Distribution</h2>
+
+        <div class="chart-content">
+
+            <div class="chart-legend">
+
+                <div class="legend-item">
+                    <span class="legend-color"
+                    style="background:#22c55e;"></span>
+                    Positive
+                </div>
+
+                <div class="legend-item">
+                    <span class="legend-color"
+                    style="background:#ef4444;"></span>
+                    Negative
+                </div>
+
+                <div class="legend-item">
+                    <span class="legend-color"
+                    style="background:#eab308;"></span>
+                    Neutral
+                </div>
+
+            </div>
+
+            <div class="chart-wrapper">
+
+                <canvas id="sentimentChart"></canvas>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

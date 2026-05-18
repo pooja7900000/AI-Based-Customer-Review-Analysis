@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>About</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">
+
+        ℹ️ About
+
+    </div>
+
+</nav>
+
+<div class="about-container">
+
+    <h1>
+        🤖 AI Customer Review Intelligence
+    </h1>
+
+    <p>
+
+        This project uses Artificial Intelligence,
+        Natural Language Processing,
+        and Machine Learning algorithms
+        to analyze customer sentiments.
+
+    </p>
+
+    <div class="contact-box">
+
+        <h2>📞 Contact Information</h2>
+
+        <p>Email: ai.project@gmail.com</p>
+
+        <p>Phone: +91 9876543210</p>
+
+    </div>
+
+    <section class="feedback-section">
+
+    <h2>💬 Submit Feedback</h2>
+
+    <form id="feedbackForm">
+
+        <textarea
+            id="feedbackText"
+            placeholder="Enter your feedback here..."
+            required
+        ></textarea>
+
+        <button type="submit">
+            Submit Feedback
+        </button>
+
+    </form>
+
+    <p id="feedbackMessage"></p>
+
+    </section>
+
+</div>
+
+<script>
+
+document.getElementById("feedbackForm")
+.addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    const feedback =
+    document.getElementById("feedbackText");
+
+    const message =
+    document.getElementById("feedbackMessage");
+
+    // Check empty feedback
+    if(feedback.value.trim() === ""){
+
+        message.innerHTML =
+        "⚠ Please enter feedback";
+
+        message.style.color = "orange";
+
+        return;
+    }
+
+    // Success message
+    message.innerHTML =
+    "✅ Feedback Submitted Successfully";
+
+    message.style.color = "#22c55e";
+
+    // Clear textarea
+    feedback.value = "";
+
+});
+
+</script>
+
+</body>
+</html>
